@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- VID 0x5131 (20785), PID 0x2019 (8217) -->
+    <usb-device
+        product-id="8217"
+        vendor-id="20785" />
+</resources>

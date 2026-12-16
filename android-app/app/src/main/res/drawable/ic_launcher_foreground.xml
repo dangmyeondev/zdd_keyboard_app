@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer keycap base -->
+    <path
+        android:fillColor="#EADDFF"
+        android:pathData="M34,26 L74,26 C79.5,26 84,30.5 84,36 L84,72 C84,77.5 79.5,82 74,82 L34,82 C28.5,82 24,77.5 24,72 L24,36 C24,30.5 28.5,26 34,26 Z" />
+    <!-- Inner keycap top -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M37,31 L71,31 C74.3,31 77,33.7 77,37 L77,65 C77,68.3 74.3,71 71,71 L37,71 C33.7,71 31,68.3 31,65 L31,37 C31,33.7 33.7,31 37,31 Z" />
+    <!-- Expressive spark glyph -->
+    <path
+        android:fillColor="#5B3FD9"
+        android:pathData="M54,40 L57.5,48.5 L66,51 L57.5,53.5 L54,62 L50.5,53.5 L42,51 L50.5,48.5 Z" />
+</vector>
